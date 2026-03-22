@@ -5,7 +5,7 @@ app = Flask(__name__)
 @app.route('/')
 def dashboard():
     # Yeh raha aapka modified Tableau URL
-    tableau_url = "https://public.tableau.com/views/Book1_17741671492670/Dashboard1?:embed=yes&:showVizHome=no"
+    tableau_url = "https://public.tableau.com/views/Tableau_SkillWallet/Dashboard1?:embed=yes&:showVizHome=no"
     
     return render_template('index.html', url=tableau_url)
 
